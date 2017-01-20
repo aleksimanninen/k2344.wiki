@@ -15,9 +15,9 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
+* Nimimerkki : k2344/Aleksi Manninen
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
