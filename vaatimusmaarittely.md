@@ -47,7 +47,7 @@ Aleksi Manninen
 
 ## Asiakaspolku (Customer Journey)
 
-
+Tähän kuva jossa selostetaan miten opinnäyte työn palautus edistyy kohta kohdalta aina lautakunnalle asti!!!?!?!
 
 
 
