@@ -18,11 +18,11 @@
 * [Lähteet]()
 
 ## Johdatus
-
+Tilaaja Eli Karo Saharinen on tehnyt tilauksen, missä hän pyytää suunnittelemaan uuden järjestelmän opinnäytetyön arviointia varten.
 
 
 ### Palvelukuvaus
-
+Asiakas eli tässä tapauksessa Oppilas haluaa mahdollisimman yksinkertaisen ja automatisoidun järjestelmän johon hän voi palauttaa Opinnäytetyöehtotuksen. Ensimmäinen vaihe on että, Oppilas palauttaa työnsä järjestelmään josta se lähtee automaattisesti eteenpäin. Ensiksi Koulutusvastaava käy sen läpi , jonka täytyy hyväksyä työ. Seuraavaksi työ menee eteenpäin kahdelle ohjaajalle. Opiskelija käy ohjaajan (1) kanssa korjaus- ja parannusehdotuksia yhdessä läpi. Kunnes saavutetaan paras mahdollinen versio, sitten se lähetetään järjestelmässä ohjaajalle (2) joka lukee sen vielä läpi ja tekee tarvittavat korjauset. Opiskelija korjaa viimeiset virheet ja lähettää version 1.0 arvioitavaksi. Arviointijärjestelmä lähettää kaikki tarvittavat sähköpostit, linkit ja arviointitehtävät eteepäin muille osakkaille.
 
 
 ### Vaatimusmäärittelytyön tilaaja
