@@ -39,11 +39,11 @@ Aleksi Manninen
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-![](http://i.imgur.com/vl3OVBf.jpg)
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://i.imgur.com/Kkcw4XT.png)
+![](http://i.imgur.com/vl3OVBf.jpg)
 
 ## Asiakaspolku (Customer Journey)
 
