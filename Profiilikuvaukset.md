@@ -4,10 +4,10 @@
 * Palautus vaikutttaa tomista liian vaikealta joten hän jättää sen roikkumaan
 
 
-2 Tiina Tiukkis
-*45 vuotias tietotekniikan opettaja
-*Tiina toimii Ohjaaja opinnäytetyö prosessissa
-*Hän odottaa opiskelijan palauttavan työnsä järjestelmään jotta prosessi saadaan aluilleen
+# Tiina Tiukkis
+* 45 vuotias tietotekniikan opettaja
+* Tiina toimii Ohjaaja opinnäytetyö prosessissa
+* Hän odottaa opiskelijan palauttavan työnsä järjestelmään jotta prosessi saadaan aluilleen
 
 3.
 
