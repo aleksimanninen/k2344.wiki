@@ -85,14 +85,15 @@ Aleksi Manninen
 | REQ004 | Opettaja voi seurata prosessin etenemistä | Käytettävyys | Ohjelmoija | 
 | REQ005 | Asiakas voi kirjautua ilman tunnuksia | Käytettävyys | Ohjemoija/Ylläpitäjä |
 | REQ006 | Kutsulinkit lähtevät automaattisesti opettajille | Käytettävyys | Ohjelmoija | 
-| REQ007 | Kutsulinkit lähtevät automaattisesti asiakkaalle | Mikä osa-alue | Kuka vastaa | 
-| REQ008 | Kutsulinkit lähtevät automaatisesti vertaiselle | Mikä osa-alue | Kuka vastaa | 
-| REQ009 | Arvioinnin ollessa valmis tieto kaikille osapuolille | Mikä osa-alue | Kuka vastaa | 
+| REQ007 | Kutsulinkit lähtevät automaattisesti asiakkaalle | Käytettävyys | Ohjelmoija | 
+| REQ008 | Kutsulinkit lähtevät automaatisesti vertaiselle | Käytettävyys | Ohjelmoija | 
+| REQ009 | Arvioinnin ollessa valmis tieto kaikille osapuolille | Käytettävyys | Ohjelmoija | 
 | REQ010 | Linkit poistuvat käytöstä kun arviointi valmis | Käytettävyys | Ohjelmoija | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
 | REQ001 | Palvelua ei voi käyttää ilman tunnuksia | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -124,7 +125,7 @@ Aleksi Manninen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | HTTPS Salaus | Tietoturva | Kuka vastaa | 
+| REQ00x | HTTPS Salaus | Tietoturva | Ohjelmoija | 
 | REQ00x | x | Tietoturva | Kuka vastaa | 
 
 
@@ -136,7 +137,7 @@ Aleksi Manninen
 |:-:|:-:|:-:|:-:|
 | REQ00x | Päivitettävyys | Käytettävyys | Ohjelmoija | 
 | REQ00x | Monialusta-tuki | Käytettävyys | Ohjelmoija | 
-| REQ00x | Vaste-aika tarpeeksi pieni | Käytettävyys | Kuka vastaa | 
+| REQ00x | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
