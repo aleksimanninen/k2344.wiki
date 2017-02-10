@@ -1,4 +1,4 @@
-#Persoona 1 (Oppilas)
+#Persoona 1 (Opiskelija)
 ## Tomi Toivoton
 * 24 vuotias ITC-alan opiskelija
 * Tomi on Oppinnäytetyötä vaille valmis insinööri
