@@ -9,8 +9,10 @@
 * Tiina toimii Ohjaaja opinnäytetyö prosessissa
 * Hän odottaa opiskelijan palauttavan työnsä järjestelmään jotta prosessi saadaan aluilleen
 
-3.
-
+# Henri Huoleton
+* Henri on koulutusvastaava ITC-Alalla
+* Hän stressaa valmitusvien opiskelijoiden puolesta ja toivoo että opinnäytetyö prosessi toimisi sulavasti
+* Henri odottaa innolla järjestelmään saapuvia töitä
 4.
 
 5.
