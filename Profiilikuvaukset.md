@@ -23,6 +23,7 @@
 
 
 #Persoona 4 (Hakkeri)
+![Markus](http://imgur.com/a/bdu6y) 
 ## Markus Mutka
 * Markus on koulutusjärjestelmään kyllästynyt 29 vuotias työtön hakkeri.
 * Hän haluaa sabotoida järjestelmää mahdollisimman paljon, koska omat koulumuistot kalvavat häntä
