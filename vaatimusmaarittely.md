@@ -38,7 +38,7 @@ Aleksi Manninen
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
+[Täältä löytyy profiilikuvaukset](Profiilikuvaukset)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
