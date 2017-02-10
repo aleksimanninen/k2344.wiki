@@ -92,6 +92,7 @@ Aleksi Manninen
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+
 | REQ001 | Palvelua ei voi käyttää ilman tunnuksia | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -102,32 +103,29 @@ Aleksi Manninen
 ### Suorituskyky? (Performance)
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | x | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Kevyt käyttää | Suorituskyky | Kuka vastaa | 
+| REQ00x | Vaste-aika tarpeeksi pieni | Suorituskyky | Kuka vastaa | 
+
 
 ### Luotettavuus?
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Tietokanta varmuuskopiotu | Luotettavuus | Ylläpitäjä | 
+| REQ00x | Ei mainoksia | Luotettavuus |  | 
+| REQ00x | x | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | HTTPS Salaus | Tietoturva | Kuka vastaa | 
+| REQ00x | x | Tietoturva | Kuka vastaa | 
 
 
 ### Käytettävyys
@@ -138,7 +136,7 @@ Aleksi Manninen
 |:-:|:-:|:-:|:-:|
 | REQ00x | Päivitettävyys | Käytettävyys | Ohjelmoija | 
 | REQ00x | Monialusta-tuki | Käytettävyys | Ohjelmoija | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaste-aika tarpeeksi pieni | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
