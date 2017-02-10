@@ -1,7 +1,7 @@
-1 Tomi Toivoton
-*24 vuotias ITC-alan opiskelija
-*Tomi on Oppinnäytetyötä vaille valmis insinööri
-*Palautus vaikutttaa tomista liian vaikealta joten hän jättää sen roikkumaan
+# Tomi Toivoton
+* 24 vuotias ITC-alan opiskelija
+* Tomi on Oppinnäytetyötä vaille valmis insinööri
+* Palautus vaikutttaa tomista liian vaikealta joten hän jättää sen roikkumaan
 
 
 2 Tiina Tiukkis
