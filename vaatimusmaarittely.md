@@ -149,6 +149,7 @@ Aleksi Manninen
 
 
 [Prototyyppi](https://ninjastorage.blob.core.windows.net/html/39TXJ/index.html#013d6db7-d949-3ba6-1d7a-ea21dc72dbb8)
+Avaa uudessa välilehdessä!
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
