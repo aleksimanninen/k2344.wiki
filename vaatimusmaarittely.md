@@ -50,7 +50,8 @@ Aleksi Manninen
 
 ![](http://i.imgur.com/LrQRSM4.jpg)
 
-
+##Touchpoint (Tarttumapinta)
+![Touchpoint kuva](http://i.imgur.com/wh6TJdX.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
