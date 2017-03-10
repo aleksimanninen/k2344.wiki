@@ -148,7 +148,7 @@ Aleksi Manninen
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+[Prototyyppi](https://ninjastorage.blob.core.windows.net/html/39TXJ/index.html#013d6db7-d949-3ba6-1d7a-ea21dc72dbb8)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
