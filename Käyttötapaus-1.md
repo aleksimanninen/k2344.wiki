@@ -33,7 +33,7 @@ Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
   * 3	Sivulla täytetään kysytyt kohdat ja järjestelmä luo käyttäjälle uudet tunnukset salasanan kanssa.
   * 4   Salasana tulee sähköpostiin ja voit kirjautua järjestelmään uusilla tunnuksillasi. 
   * 5 Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  (p1)
+  * P1
   * Järjetelmästä antaa uuden salasanan kun, käy luomassa uuden käyttäjän jo olemassa olevalla tunnuksella.(Sähköpostilla)
 
 ### Poikkeukset
