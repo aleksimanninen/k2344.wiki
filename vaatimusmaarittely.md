@@ -70,9 +70,9 @@ Aleksi Manninen
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-| Id | Käyttötapaukset | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| Käyttötapaus 1 | Vaatimus? |
+| Id | Käyttötapaukset |
+|:-:|:-:|
+| Käyttötapaus 1 | [Käyttötapaus1](Käyttötapaus 1) |
 | Käyttötapaus 2 | Vaatimus? |
 
 
