@@ -33,12 +33,12 @@ Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
   * 3	Sivulla täytetään kysytyt kohdat ja järjestelmä luo käyttäjälle uudet tunnukset salasanan kanssa.
   * 4   Salasana tulee sähköpostiin ja voit kirjautua järjestelmään uusilla tunnuksillasi. 
   * 5 Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * P1
+  * (P1)
   * Järjetelmästä antaa uuden salasanan kun, käy luomassa uuden käyttäjän jo olemassa olevalla tunnuksella.(Sähköpostilla)
 
 ### Poikkeukset
  
-   * P1	Salasanan aktivointi/vaihto.
+   * P1	Salasanan käyttöönotto
 Järjestelmä ilmoittaa uuden salasanan sähköpostiin, jos linkkiä uuteen salasanaa ei aktivoida kirjatumalla viikon kuluessa, salasana poistuu käytöstä ja käyttäjä joutuu rekisteröitymään uudelleen.
 
 Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
@@ -47,7 +47,7 @@ Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, jo
 
 Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
 
-  * P2	
+  * P2 Sähköposti on jo käytössä... ens viikolla lisää....
 	
 ### Lopputulos	
 
