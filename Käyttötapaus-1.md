@@ -1,7 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+## Tunnusten luominen
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
 
 ## Kuva
 
@@ -10,17 +9,17 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Aleksi Manninen
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * 10.3.2017 / Versio v0.9	Kirjataan laatimispäivä ja versio.
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	esim. Opiskelija   Kaikki oikeudet
+  * rooli 2	esim. Ohjaaja   Kaikki oikeudet
+  * rooli 3	esim. Tilaaja	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
@@ -29,9 +28,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
+  * 1	Esim. Käyttäjä kirjautuu järjestelmään.
+  * 2	Etusivulla on linkki josta pääsee tekemään itselleen uuden tunnukset.
+  * 3	Sivulla täytetään kysytyt kohdat ja järjestelmä luo käyttäjälle uudet tunnukset salasanan kanssa.
 (P1)
   * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
   * 5	
