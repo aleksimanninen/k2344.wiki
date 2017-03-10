@@ -17,9 +17,9 @@ Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. Opiskelija   Kaikki oikeudet
-  * rooli 2	esim. Ohjaaja   Kaikki oikeudet
-  * rooli 3	esim. Tilaaja	Kaikki oikeudet
+  * rooli 1	 Opiskelija   (Kaikki oikeudet)
+  * rooli 2	 Ohjaaja   (Kaikki oikeudet)
+  * rooli 3	 Tilaaja	(Kaikki oikeudet)
 
 ### Esitiedot/ehdot	
 
@@ -28,16 +28,18 @@ Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käyttäjä kirjautuu järjestelmään.
+  * 1	Käyttäjä kirjautuu järjestelmään.
   * 2	Etusivulla on linkki josta pääsee tekemään itselleen uuden tunnukset.
   * 3	Sivulla täytetään kysytyt kohdat ja järjestelmä luo käyttäjälle uudet tunnukset salasanan kanssa.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 4   Salasana tulee sähköpostiin ja voit kirjautua järjestelmään uusilla tunnuksillasi. 
+  * 5 Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
+  (p1)
+  * Järjetelmästä antaa uuden salasanan kun, käy luomassa uuden käyttäjän jo olemassa olevalla tunnuksella.(Sähköpostilla)
 
 ### Poikkeukset
  
-   * P1	
+   * P1	Salasanan aktivointi/vaihto.
+Järjestelmä ilmoittaa uuden salasanan sähköpostiin, jos linkkiä uuteen salasanaa ei aktivoida kirjatumalla viikon kuluessa, salasana poistuu käytöstä ja käyttäjä joutuu rekisteröitymään uudelleen.
 
 Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
