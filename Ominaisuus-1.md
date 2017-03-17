@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 1
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Opiskelija voi tarkastella arvionnin edistymistä kokonaisuutena ja myös arvioijakohtaisena
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
@@ -18,28 +18,27 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+-Opiskelija kirjautuu palveluun ja käy katsomassa joko on saanut vertaisarvion.
+-Vertainen on käynyt antamassa omat kommenttissa ja numeroehdotuksen järjestelmään.
+-Opiskelija näkee miten hänen työnsä on arvioitu ja voi kirjautua ulos.
 #3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Arviointi](http://i.imgur.com/JywDFU0.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
-
+* Opiskelija näkee kaikkien jo arvionsa antaneiden arvosanat ja kommentit yhdeltä sivulta.
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Arviointi tulee näkymään välittömästi opiskelijalle sen jättämisen jälkeen
+ 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Arvioinnin kommentit eivät saa olla liian pitkiä ja numero arviointi 1-5
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
