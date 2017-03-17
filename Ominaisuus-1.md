@@ -21,7 +21,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 -Opiskelija kirjautuu palveluun ja käy katsomassa joko on saanut vertaisarvion.
 -Vertainen on käynyt antamassa omat kommenttissa ja numeroehdotuksen järjestelmään.
 -Opiskelija näkee miten hänen työnsä on arvioitu ja voi kirjautua ulos.
-#3
+
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
