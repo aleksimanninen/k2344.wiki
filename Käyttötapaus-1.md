@@ -11,7 +11,7 @@ Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
 
 ###Laatija	Aleksi Manninen
 
-  * 10.3.2017 / Versio v0.9	Kirjataan laatimispäivä ja versio.
+  * 10.3.2017 / Versio v0.9	
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
@@ -47,26 +47,19 @@ Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, jo
 
 Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
 
-  * P2 Sähköposti on jo käytössä... ens viikolla lisää....
+  * P2 Sähköposti on jo käytössä
+Järjestelmä ilmoittaa tunnuksia tehtäessä että sähköposti on varattu ja palauttaa samalla unohtuneen salasanan sähköpostiin uudelleen kirjautumista varten
+
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Lopputuloksena on ,että käyttäjä voi luoda uudet tunnukset ja voi kirjautua niillä palveluun.
+Myös salasanan vaihto ja sen palautus on mahdollista.
+	
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+ Muutoksia tehdään n.10/päivässä
 
 
 
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-
-Kiitokset alkuperäisen tekijöille!
