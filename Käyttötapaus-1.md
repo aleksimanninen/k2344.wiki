@@ -41,11 +41,6 @@ Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
    * P1	Salasanan käyttöönotto
 Järjestelmä ilmoittaa uuden salasanan sähköpostiin, jos linkkiä uuteen salasanaa ei aktivoida kirjatumalla viikon kuluessa, salasana poistuu käytöstä ja käyttäjä joutuu rekisteröitymään uudelleen.
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
 
   * P2 Sähköposti on jo käytössä
 Järjestelmä ilmoittaa tunnuksia tehtäessä että sähköposti on varattu ja palauttaa samalla unohtuneen salasanan sähköpostiin uudelleen kirjautumista varten
