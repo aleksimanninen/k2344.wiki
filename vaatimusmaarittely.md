@@ -72,8 +72,8 @@ Aleksi Manninen
 
 | Id | Käyttötapaukset |
 |:-:|:-:|
-| Käyttötapaus 1 | [Käyttötapaus1](Käyttötapaus 1) |
-| Käyttötapaus 2 | Vaatimus? |
+| Käyttötapaus 1 | [Käyttötapaus1](Käyttötapaus-1) |
+| Käyttötapaus 2 | [Käyttötapaus2](Käyttötapaus-2) |
 
 
 
