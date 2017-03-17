@@ -1,4 +1,4 @@
-# Ominaisuus 1
+# Arviointi
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
