@@ -33,7 +33,7 @@ näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Opiskelija näkee kaikkien jo arvionsa antaneiden arvosanat ja kommentit yhdeltä sivulta.
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Arviointi tulee näkymään välittömästi opiskelijalle sen jättämisen jälkeen
+* Kommentit tulevat näkymään välittömästi opiskelijalle niiden jättämisen jälkeen
  
 
 ### Ominaisuuteen liittyvät rajaukset
