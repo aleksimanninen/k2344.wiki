@@ -10,7 +10,7 @@ Opiskelija voi tarkastella arvionnin edistymistä kokonaisuutena ja myös arvioi
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 * [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
@@ -38,7 +38,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Arvioinnin kommentit eivät saa olla liian pitkiä ja numero arviointi 1-5
+* Arvioinnin kommentit eivät saa olla liian pitkiä.
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
