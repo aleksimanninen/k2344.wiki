@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](#Stakeholder-map)
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
+* [Yleinen käyttötapaus](Käyttötapaus-1)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp](https://ninjastorage.blob.core.windows.net/html/39TXJ/index.html#013d6db7-d949-3ba6-1d7a-ea21dc72dbb8)
