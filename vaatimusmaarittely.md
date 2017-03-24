@@ -35,7 +35,7 @@ Karo Saharinen , Narsuman ja Paavo Nelimarkka
 Aleksi Manninen
 
 ## Asiakastarina
-
+[Touchpoint](http://i.imgur.com/wS06jmj.png)
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
