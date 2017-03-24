@@ -13,8 +13,7 @@
 * [Palvelu MockUp](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#julkaisun-suunnitelma)
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Lähteet](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#l%C3%A4hteet)
 
 ## Johdatus
 Tilaaja Eli Karo Saharinen on tehnyt tilauksen, missä hän pyytää suunnittelemaan uuden järjestelmän opinnäytetyön arviointia varten.
