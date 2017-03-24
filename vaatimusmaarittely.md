@@ -177,7 +177,7 @@ Avaa uudessa välilehdessä!
 
 
 
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
+
 
 ### Ylläpito (Maintenance)
 
@@ -190,7 +190,7 @@ Avaa uudessa välilehdessä!
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
-# Testauksen vaatimukset (Testing requirements)
+
 
 ### Testattavuus
 
