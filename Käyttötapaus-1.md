@@ -9,7 +9,7 @@ Tässä käsitellään kuinka voit luoda itsellesi uudet tunnukset palveluun
 
 
 
-###Laatija	Aleksi Manninen
+### Laatija	Aleksi Manninen
 
   * 10.3.2017 / Versio v0.9	
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
