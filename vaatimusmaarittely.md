@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
-* [Yleinen käyttötapaus](Käyttötapaus-1)
+* [Yleinen käyttötapaus](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp](https://ninjastorage.blob.core.windows.net/html/39TXJ/index.html#013d6db7-d949-3ba6-1d7a-ea21dc72dbb8)
