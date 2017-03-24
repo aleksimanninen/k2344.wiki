@@ -45,5 +45,5 @@ Askel ja odotettu tulos
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Jos palautteen muokkaus onnistuu ja muut käyttäjät näkevät muokkauksen
+* FAIL: Jos palauteen muokkaus epäonnistu
