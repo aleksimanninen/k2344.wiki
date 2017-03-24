@@ -10,7 +10,7 @@
 
 ### Testitapauksen kuvaus
 
-Pyritään testaamaan kuinka arviointi järjestelmä tallentaa jo annetut arvioinnit talteen
+Pyritään testaamaan kuinka arviointi järjestelmä tallentaa jo annetut arvioinnit.
 
 ### Lähde testille
 
@@ -45,5 +45,5 @@ Askel ja odotettu tulos
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Muut käyttäjät näkevät muiden antamat palautteet
+* FAIL: Jos muut käyttäjät eivät näe annettua palautetta
