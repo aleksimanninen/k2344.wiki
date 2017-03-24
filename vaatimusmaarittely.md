@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#Stakeholder-map)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus](Käyttötapaus-1)
