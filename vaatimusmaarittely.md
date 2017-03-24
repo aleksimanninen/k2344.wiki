@@ -12,8 +12,7 @@
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
+* [Julkaisun suunnitelma](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#julkaisun-suunnitelma)
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
