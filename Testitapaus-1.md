@@ -41,7 +41,7 @@ Askel ja odotettu tulos
 
 ### Testin lopputilanne (End-State)
 
-*Käyttäjä näkee että palaute on tallentunut järjestelmään ja se on tarkasteltavissa
+* Käyttäjä näkee että palaute on tallentunut järjestelmään ja se on tarkasteltavissa
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
