@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](Asiakastarina)
+* [Asiakastarina](https://github.com/aleksimanninen/k2344/wiki/vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#Stakeholder-map)
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
