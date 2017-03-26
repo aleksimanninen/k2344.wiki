@@ -33,6 +33,9 @@ Karo Saharinen , Narsuman ja Paavo Nelimarkka
 Aleksi Manninen
 
 ## Asiakastarina
+
+* Karo on kyllästynyt paperiseen opinnäytetyön toteutukseen. Hirveät paperinkasat saavat jäädä menneisyyteen. Meitä opiskelijoita on pyydetty suunnitelemaan sähköinen palvelu asioiden parantamiseksi.
+
 [Touchpoint](http://i.imgur.com/wS06jmj.png)
 
 
