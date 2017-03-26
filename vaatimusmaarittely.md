@@ -155,18 +155,18 @@ Avaa uudessa välilehdessä!
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 1](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-1) |-|Ei muuta |
+| [Ominaisuus 2](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-2) |-|Ei muuta |
+| [Ominaisuus 3](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-3) |-|Ei muuta |
 
 
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Arviointi | Marko Polo |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Salasanan vaihto | Marko Polo |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Tulosten tarkastelu | Marko Polo |
+| 1.1.201x [Ominaisuus 1]https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-1) | Arviointi | Marko Polo |-
+| 1.4.201x [Ominaisuus 2](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-2) | Salasanan vaihto | Marko Polo |-
+| 15.4.201x [Ominaisuus 3](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-3) | Tulosten tarkastelu | Marko Polo |-|
 
 
 
