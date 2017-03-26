@@ -164,7 +164,7 @@ Avaa uudessa välilehdessä!
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1]https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-1) | Arviointi | Marko Polo |-
+| 1.1.201x [Ominaisuus 1](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-1) | Arviointi | Marko Polo |-
 | 1.4.201x [Ominaisuus 2](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-2) | Salasanan vaihto | Marko Polo |-
 | 15.4.201x [Ominaisuus 3](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-3) | Tulosten tarkastelu | Marko Polo |-|
 
