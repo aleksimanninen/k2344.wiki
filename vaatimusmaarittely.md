@@ -98,13 +98,6 @@ Aleksi Manninen
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Palvelua ei voi käyttää ilman tunnuksia | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 ### Suorituskyky? (Performance)
@@ -122,8 +115,8 @@ Aleksi Manninen
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Tietokanta varmuuskopiotu | Luotettavuus | Ylläpitäjä | 
-| REQ00x | Ei mainoksia | Luotettavuus |  | 
-| REQ00x | x | Luotettavuus | Kuka vastaa | 
+| REQ00x | Ei mainoksia | Luotettavuus | Yllätäpitäjä | 
+
 
 
 ### Tietoturva?
@@ -131,8 +124,8 @@ Aleksi Manninen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | HTTPS Salaus | Tietoturva | Ohjelmoija | 
-| REQ00x | x | Tietoturva | Kuka vastaa | 
+| REQ00x | HTTPS Salaus | Tietoturva | Ylläpitäjä | 
+| REQ00x | Tunnistautuminen | Tietoturva | Ylläpitäjä | 
 
 
 ### Käytettävyys
@@ -141,11 +134,10 @@ Aleksi Manninen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Päivitettävyys | Käytettävyys | Ohjelmoija | 
+| REQ00x | Päivitettävyys | Käytettävyys | Ohjelmoija/Ylläpitäjä | 
 | REQ00x | Monialusta-tuki | Käytettävyys | Ohjelmoija | 
 | REQ00x | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+
 
 
 ## Palvelu MockUp-prototyyppi
@@ -172,10 +164,9 @@ Avaa uudessa välilehdessä!
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Arviointi | Marko Polo |
+| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Salasanan vaihto | Marko Polo |
+| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Tulosten tarkastelu | Marko Polo |
 
 
 
@@ -188,7 +179,5 @@ Avaa uudessa välilehdessä!
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+
 
