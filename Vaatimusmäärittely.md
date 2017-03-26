@@ -26,7 +26,7 @@ Asiakas eli tässä tapauksessa Oppilas haluaa mahdollisimman yksinkertaisen ja 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Karo Saharinen , Narsuman ja Paavo Nelimarkka
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
