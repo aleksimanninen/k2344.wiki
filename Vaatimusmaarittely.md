@@ -92,8 +92,8 @@ Aleksi Manninen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Kevyt käyttää | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaste-aika tarpeeksi pieni | Suorituskyky | Kuka vastaa | 
+| REQ001 | Kevyt käyttää | Suorituskyky | Kuka vastaa | 
+| REQ002 | Vaste-aika tarpeeksi pieni | Suorituskyky | Kuka vastaa | 
 
 
 ### Luotettavuus?
@@ -101,8 +101,8 @@ Aleksi Manninen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Tietokanta varmuuskopiotu | Luotettavuus | Ylläpitäjä | 
-| REQ00x | Ei mainoksia | Luotettavuus | Yllätäpitäjä | 
+| REQ003 | Tietokanta varmuuskopiotu | Luotettavuus | Ylläpitäjä | 
+| REQ004 | Ei mainoksia | Luotettavuus | Yllätäpitäjä | 
 
 
 
@@ -111,8 +111,8 @@ Aleksi Manninen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | HTTPS Salaus | Tietoturva | Ylläpitäjä | 
-| REQ00x | Tunnistautuminen | Tietoturva | Ylläpitäjä | 
+| REQ005 | HTTPS Salaus | Tietoturva | Ylläpitäjä | 
+| REQ006 | Tunnistautuminen | Tietoturva | Ylläpitäjä | 
 
 
 ### Käytettävyys
@@ -121,9 +121,9 @@ Aleksi Manninen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Päivitettävyys | Käytettävyys | Ohjelmoija/Ylläpitäjä | 
-| REQ00x | Monialusta-tuki | Käytettävyys | Ohjelmoija | 
-| REQ00x | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
+| REQ007 | Päivitettävyys | Käytettävyys | Ohjelmoija/Ylläpitäjä | 
+| REQ008 | Monialusta-tuki | Käytettävyys | Ohjelmoija | 
+| REQ009 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 
 
 
@@ -151,9 +151,9 @@ Avaa uudessa välilehdessä!
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-1) | Arviointi | Marko Polo |-
-| 1.4.201x [Ominaisuus 2](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-2) | Salasanan vaihto | Marko Polo |-
-| 15.4.201x [Ominaisuus 3](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-3) | Tulosten tarkastelu | Marko Polo |-|
+| 1.4.2017 [Ominaisuus 1](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-1) | Arviointi | Marko Polo |-
+| 10.4.2017 [Ominaisuus 2](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-2) | Salasanan vaihto | Marko Polo |-
+| 15.4.2017 [Ominaisuus 3](https://github.com/aleksimanninen/k2344/wiki/Ominaisuus-3) | Tulosten tarkastelu | Marko Polo |-|
 
 
 
